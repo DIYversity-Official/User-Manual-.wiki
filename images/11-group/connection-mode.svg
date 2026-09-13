@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <defs>
+    <linearGradient id="flow" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#ff6b6b"/><stop offset="0.25" stop-color="#ffd43b"/>
+      <stop offset="0.5" stop-color="#69db7c"/><stop offset="0.75" stop-color="#4dabf7"/>
+      <stop offset="1" stop-color="#b197fc"/>
+    </linearGradient>
+    <linearGradient id="same" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#ff6b6b"/><stop offset="0.5" stop-color="#ffd43b"/><stop offset="1" stop-color="#4dabf7"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="900" height="330" rx="18" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="450" y="38" font-size="21" font-weight="700" text-anchor="middle" fill="#1f2328">연결 모드 2가지</text>
+
+  <!-- 하나로 잇기 -->
+  <rect x="24" y="56" width="852" height="118" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="44" y="86" font-size="17" font-weight="700" fill="#1f2328">① 하나로 잇기</text>
+  <text x="170" y="86" font-size="14" fill="#57606a">여러 줄이 한 줄처럼 이어집니다. 흐르는 연출이 기기 경계를 넘어 계속 흘러갑니다.</text>
+  <rect x="60" y="112" width="240" height="18" rx="9" fill="url(#flow)"/>
+  <rect x="330" y="112" width="240" height="18" rx="9" fill="url(#flow)" transform="translate(0 0)"/>
+  <rect x="600" y="112" width="240" height="18" rx="9" fill="url(#flow)"/>
+  <rect x="60" y="112" width="780" height="18" rx="9" fill="url(#flow)" opacity="0.0"/>
+  <path d="M300 121 h30 M570 121 h30" stroke="#8c959f" stroke-width="2" stroke-dasharray="4 3"/>
+  <path d="M790 150 l24 0 m-8 -6 l8 6 l-8 6" fill="none" stroke="#57606a" stroke-width="2"/>
+  <text x="180" y="156" font-size="13" text-anchor="middle" fill="#1f2328">마스터</text>
+  <text x="450" y="156" font-size="13" text-anchor="middle" fill="#1f2328">슬레이브1</text>
+  <text x="720" y="156" font-size="13" text-anchor="middle" fill="#1f2328">슬레이브2</text>
+
+  <!-- 함께 재생 -->
+  <rect x="24" y="188" width="852" height="124" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="44" y="218" font-size="17" font-weight="700" fill="#1f2328">② 함께 재생</text>
+  <text x="170" y="218" font-size="14" fill="#57606a">모든 기기가 같은 연출을 각자의 줄 전체에서 동시에 재생합니다. 기기마다 시작 딜레이를 줄 수 있습니다.</text>
+  <rect x="60" y="244" width="240" height="18" rx="9" fill="url(#same)"/>
+  <rect x="330" y="244" width="240" height="18" rx="9" fill="url(#same)"/>
+  <rect x="600" y="244" width="240" height="18" rx="9" fill="url(#same)"/>
+  <text x="180" y="290" font-size="13" text-anchor="middle" fill="#1f2328">마스터</text>
+  <text x="450" y="290" font-size="13" text-anchor="middle" fill="#1f2328">슬레이브1</text>
+  <text x="720" y="290" font-size="13" text-anchor="middle" fill="#1f2328">슬레이브2</text>
+</svg>
