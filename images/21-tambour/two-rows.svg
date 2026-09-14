@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#e8590c"/>
+    </marker>
+    <linearGradient id="r1" x1="0" x2="1"><stop offset="0" stop-color="#ff6b6b"/><stop offset="1" stop-color="#ffd43b"/></linearGradient>
+    <linearGradient id="r2f" x1="0" x2="1"><stop offset="0" stop-color="#b197fc"/><stop offset="1" stop-color="#69db7c"/></linearGradient>
+    <linearGradient id="r2r" x1="0" x2="1"><stop offset="0" stop-color="#69db7c"/><stop offset="1" stop-color="#b197fc"/></linearGradient>
+  </defs>
+  <rect x="0" y="0" width="900" height="420" rx="18" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="450" y="38" font-size="21" font-weight="700" text-anchor="middle" fill="#1f2328">제어기 1대로 LED 2줄 — 구간 나누기 + 방향 반전</text>
+
+  <!-- 왼쪽: 그냥 이어 붙인 경우 -->
+  <rect x="24" y="60" width="418" height="270" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="233" y="90" font-size="16" font-weight="700" text-anchor="middle" fill="#1f2328">나누지 않으면</text>
+  <rect x="44" y="140" width="64" height="44" rx="8" fill="#fcc419" stroke="#e0a800"/>
+  <text x="76" y="167" font-size="13" font-weight="700" text-anchor="middle" fill="#1f2328">제어기</text>
+  <rect x="120" y="150" width="280" height="16" rx="8" fill="url(#r1)"/>
+  <path d="M400 158 q24 0 24 30 q0 30 -24 30" fill="none" stroke="#adb5bd" stroke-width="10" stroke-linecap="round"/>
+  <rect x="120" y="210" width="280" height="16" rx="8" fill="url(#r2f)"/>
+  <line x1="150" y1="126" x2="370" y2="126" stroke="#e8590c" stroke-width="3" marker-end="url(#ar)"/>
+  <line x1="370" y1="248" x2="150" y2="248" stroke="#e8590c" stroke-width="3" marker-end="url(#ar)"/>
+  <text x="84" y="131" font-size="12" fill="#57606a">1줄</text>
+  <text x="84" y="253" font-size="12" fill="#57606a">2줄</text>
+  <text x="233" y="290" font-size="14" text-anchor="middle" fill="#1f2328">2줄은 꺾여 돌아오므로 흐름이 <tspan font-weight="700">반대로</tspan> 흐릅니다</text>
+  <text x="233" y="312" font-size="12" text-anchor="middle" fill="#8c959f">(1줄 → , 2줄 ←)</text>
+
+  <!-- 오른쪽: 2등분 + ② 반전 -->
+  <rect x="458" y="60" width="418" height="270" rx="14" fill="#fff9db" stroke="#ffe066"/>
+  <text x="667" y="90" font-size="16" font-weight="700" text-anchor="middle" fill="#1f2328">2등분 + ② 조각 ⇄</text>
+  <rect x="478" y="140" width="64" height="44" rx="8" fill="#fcc419" stroke="#e0a800"/>
+  <text x="510" y="167" font-size="13" font-weight="700" text-anchor="middle" fill="#1f2328">제어기</text>
+  <rect x="554" y="150" width="280" height="16" rx="8" fill="url(#r1)"/>
+  <path d="M834 158 q24 0 24 30 q0 30 -24 30" fill="none" stroke="#adb5bd" stroke-width="10" stroke-linecap="round"/>
+  <rect x="554" y="210" width="280" height="16" rx="8" fill="url(#r2r)"/>
+  <line x1="584" y1="126" x2="804" y2="126" stroke="#e8590c" stroke-width="3" marker-end="url(#ar)"/>
+  <line x1="584" y1="248" x2="804" y2="248" stroke="#e8590c" stroke-width="3" marker-end="url(#ar)"/>
+  <text x="518" y="131" font-size="12" fill="#57606a">①</text>
+  <text x="518" y="253" font-size="12" fill="#57606a">② ⇄</text>
+  <text x="667" y="290" font-size="14" text-anchor="middle" fill="#1f2328">두 줄 모두 <tspan font-weight="700">같은 방향</tspan>으로 흐릅니다</text>
+  <text x="667" y="312" font-size="12" text-anchor="middle" fill="#8c959f">(①줄 → , ②줄 →)</text>
+
+  <rect x="24" y="346" width="852" height="58" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="450" y="371" font-size="14" text-anchor="middle" fill="#1f2328">LED 한 줄을 탬버보드에 <tspan font-weight="700">ㄷ자로 꺾어</tspan> 두 줄로 붙였을 때: 꺾이는 지점에서 <tspan font-weight="700">2등분</tspan> 하고,</text>
+  <text x="450" y="393" font-size="14" text-anchor="middle" fill="#1f2328">돌아오는 줄(②)에 <tspan font-weight="700">⇄ 방향 반전</tspan>을 켜면 두 줄이 같은 방향으로 움직입니다.</text>
+</svg>
