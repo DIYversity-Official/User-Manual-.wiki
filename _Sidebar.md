@@ -1,5 +1,7 @@
 ### [[📘 DIYversity 매뉴얼|DIYversity-메뉴얼]]
 
+🔍 **[매뉴얼 검색](https://diyversity-official.github.io/User-Manual-/)**
+
 **1부 · 시작하기**
 - [[1. 제품 소개|01-제품-소개]]
 - [[2. AP 모드로 접속|02-AP-모드로-접속하기]]

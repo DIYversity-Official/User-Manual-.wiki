@@ -2,6 +2,8 @@
 
 LED 라인조명 **제어기**와 **DIYversity 앱** 사용법을 화면과 함께 차례대로 안내합니다.
 
+> 🔍 **[매뉴얼 검색](https://diyversity-official.github.io/User-Manual-/)** — 궁금한 낱말(예: 깜빡, 비밀번호, 초기화)로 매뉴얼 전체를 바로 찾을 수 있습니다.
+
 ![설치 구성 3가지](images/01-intro/topology.svg)
 
 > 기준: 앱 7.0.2 · 제어기 펌웨어 v1.0.25 · 화면은 안드로이드 기준 (아이폰도 같은 순서입니다)
