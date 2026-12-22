@@ -9,23 +9,33 @@
 
 [[공통 1. AP 모드로 처음 접속하기|공통-01-AP-모드로-접속하기]]를 마쳐 폰이 제어기 WiFi에 연결된 상태에서 시작합니다.
 
+## 움직이는 그림으로 따라 하기
+
+<img src="images/anim/02-router-connect.gif" width="300" alt="공유기를 고르고 비밀번호를 넣은 뒤 앱에서 기기를 확인하는 순서">
+
+막히는 곳이 있으면 아래 단계별 설명을 보세요.
+
 ---
 
 ## ① "WiFi 연결 설정" 누르기
-
-<table><tr>
-<td width="300" valign="top"><img src="images/03-wifi/01-welcome-wifi.png" width="280" height="570"><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
-<td width="320" valign="top">
 
 첫 화면에서 **WiFi 연결 설정** 을 누릅니다.
 
 제어기 화면 아래쪽에 **네트워크 연결** 창이 열립니다.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<details>
+<summary><b>화면 그림 보기</b></summary>
 
-</td></tr></table>
+<img src="images/03-wifi/01-welcome-wifi.png" width="280" height="570">
+
+</details>
 
 ## ② 공유기 고르기
+
+목록에서 연결할 공유기를 누릅니다. `DIYversity-` 로 시작하는 이름은 다른 제어기의 WiFi이니 고르지 마세요.
+
+<details>
+<summary><b>멈춘 그림으로 천천히 보기</b></summary>
 
 <table><tr>
 <td width="300" valign="top"><img src="images/03-wifi/02-network-sheet.png" width="280" height="570"><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -35,7 +45,12 @@
 <td valign="top">목록에서 <b>연결할 공유기</b>를 누릅니다. 🔒 표시는 비밀번호가 있는 WiFi입니다. <code>DIYversity-</code> 로 시작하는 이름은 다른 제어기의 WiFi이니 고르지 마세요.</td>
 </tr></table>
 
+</details>
+
 ## ③ 공유기 비밀번호 입력 → 연결
+
+<details>
+<summary><b>멈춘 그림으로 천천히 보기</b></summary>
 
 <table><tr>
 <td width="300" valign="top"><img src="images/03-wifi/04-password-sheet.png" width="280" height="570"><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -45,21 +60,27 @@
 <td valign="top">① 공유기 비밀번호를 입력하고 ② <b>연결</b> 을 누릅니다.</td>
 </tr></table>
 
-## ④ 저장 안내 확인
+</details>
 
-<table><tr>
-<td width="300" valign="top"><img src="images/03-wifi/06-saved-toast.png" width="280" height="570"><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
-<td width="320" valign="top">
+## ④ 저장 안내 확인
 
 아래쪽에 **"… 기기가 해당 네트워크로 접속합니다"** 안내가 잠깐 나타납니다.
 
 제어기가 재부팅 없이 공유기에 접속합니다. 이때 폰과 제어기의 연결이 잠시 끊길 수 있습니다.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<details>
+<summary><b>화면 그림 보기</b></summary>
 
-</td></tr></table>
+<img src="images/03-wifi/06-saved-toast.png" width="280" height="570">
+
+</details>
 
 ## ⑤ 폰 WiFi를 공유기로 되돌리기
+
+폰의 **설정 → Wi-Fi** 에서 **제어기와 같은 공유기**를 누릅니다. **"연결됨"** 이 보이면 [앱에서 제어기를 찾습니다](공통-03-앱으로-기기-찾기).
+
+<details>
+<summary><b>멈춘 그림으로 천천히 보기</b></summary>
 
 <table><tr>
 <td width="300" valign="top"><img src="images/03-wifi/07-phone-back-to-router.png" width="280" height="570"><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -68,6 +89,8 @@
 <td valign="top">폰의 <b>설정 → Wi-Fi</b> 에서 <b>제어기와 같은 공유기</b>를 누릅니다.</td>
 <td valign="top"><b>"연결됨"</b> 이 보이면 완료입니다. 이제 <a href="공통-03-앱으로-기기-찾기">앱에서 제어기를 찾습니다</a>.</td>
 </tr></table>
+
+</details>
 
 ---
 
